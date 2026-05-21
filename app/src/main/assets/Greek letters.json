@@ -1,0 +1,34 @@
+{
+  "name": "Letters in the Greek alphabet",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Epsilon",
+    "Zeta",
+    "Eta",
+    "Theta",
+    "Iota",
+    "Kappa",
+    "Lambda",
+    "Mu",
+    "Nu",
+    "Xi",
+    "Omicron",
+    "Pi",
+    "Rho",
+    "Sigma",
+    "Tau",
+    "Upsilon",
+    "Phi",
+    "Chi",
+    "Psi",
+    "Omega"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

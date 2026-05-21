@@ -1,0 +1,30 @@
+{
+  "name": "Words ending in -ology",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Biology",
+    "Psychology",
+    "Sociology",
+    "Anthropology",
+    "Theology",
+    "Geology",
+    "Ecology",
+    "Archaeology",
+    "Meteorology",
+    "Zoology",
+    "Neurology",
+    "Oncology",
+    "Cardiology",
+    "Dermatology",
+    "Radiology",
+    "Pathology",
+    "Immunology",
+    "Virology",
+    "Pharmacology",
+    "Cosmology"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

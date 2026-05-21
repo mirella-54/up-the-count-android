@@ -1,0 +1,30 @@
+{
+  "name": "Famous lead singers of bands",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Freddie Mercury",
+    "Mick Jagger",
+    "Robert Plant",
+    "Axl Rose",
+    "Kurt Cobain",
+    "Bono",
+    "Steven Tyler",
+    "Jim Morrison",
+    "Debbie Harry",
+    "Eddie Vedder",
+    "Chris Martin",
+    "Thom Yorke",
+    "Dave Grohl",
+    "Stevie Nicks",
+    "Ozzy Osbourne",
+    "Anthony Kiedis",
+    "Hayley Williams",
+    "Liam Gallagher",
+    "Alex Turner",
+    "Brandon Flowers"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

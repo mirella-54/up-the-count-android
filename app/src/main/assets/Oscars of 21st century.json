@@ -1,0 +1,35 @@
+{
+  "name": "Best Picture Oscar winners of the 21st century",
+  "type": "sealed",
+  "difficulty": "Hard",
+  "answers": [
+    "Gladiator",
+    "A Beautiful Mind",
+    "Chicago",
+    "The Lord of the Rings: The Return of the King",
+    "Million Dollar Baby",
+    "Crash",
+    "The Departed",
+    "No Country for Old Men",
+    "Slumdog Millionaire",
+    "The Hurt Locker",
+    "The King's Speech",
+    "The Artist",
+    "Argo",
+    "12 Years a Slave",
+    "Birdman",
+    "Spotlight",
+    "Moonlight",
+    "The Shape of Water",
+    "Green Book",
+    "Parasite",
+    "Nomadland",
+    "CODA",
+    "Everything Everywhere All at Once",
+    "Oppenheimer",
+    "Anora"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

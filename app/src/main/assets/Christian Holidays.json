@@ -1,0 +1,32 @@
+{
+  "name": "Christian holidays",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Christmas",
+    "Christmas Eve",
+    "Good Friday",
+    "Easter Sunday",
+    "Easter Monday",
+    "Ash Wednesday",
+    "Palm Sunday",
+    "Maundy Thursday",
+    "Holy Saturday",
+    "Pentecost",
+    "Ascension Day",
+    "Epiphany",
+    "All Saints' Day",
+    "All Souls' Day",
+    "Candlemas",
+    "Assumption of Mary",
+    "Corpus Christi",
+    "Trinity Sunday",
+    "Christ the King Sunday",
+    "Transfiguration",
+    "Annunciation",
+    "Immaculate Conception"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

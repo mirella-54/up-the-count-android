@@ -1,0 +1,37 @@
+{
+  "name": "Video game consoles",
+  "type": "open",
+  "difficulty": "Expert",
+  "answers": [
+    "Magnavox Odyssey",
+    "Atari 2600",
+    "Atari 5200",
+    "Atari 7800",
+    "Nintendo Entertainment System",
+    "Super Nintendo Entertainment System",
+    "Nintendo 64",
+    "GameCube",
+    "Wii",
+    "Wii U",
+    "Nintendo DS",
+    "Nintendo 3DS",
+    "Nintendo Switch",
+    "Sega Master System",
+    "Sega Genesis",
+    "Sega Saturn",
+    "Dreamcast",
+    "PlayStation",
+    "PlayStation 2",
+    "PlayStation 3",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Xbox",
+    "Xbox 360",
+    "Xbox One",
+    "Xbox Series X",
+    "Xbox Series S"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

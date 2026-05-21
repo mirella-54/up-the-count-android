@@ -1,0 +1,17 @@
+{
+  "name": "Seven Wonders of the Ancient World",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Great Pyramid of Giza",
+    "Hanging Gardens of Babylon",
+    "Statue of Zeus at Olympia",
+    "Temple of Artemis at Ephesus",
+    "Mausoleum at Halicarnassus",
+    "Colossus of Rhodes",
+    "Lighthouse of Alexandria"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

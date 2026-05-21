@@ -1,0 +1,18 @@
+{
+  "name": "Moon phases",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "New Moon",
+    "Waxing Crescent",
+    "First Quarter",
+    "Waxing Gibbous",
+    "Full Moon",
+    "Waning Gibbous",
+    "Third Quarter",
+    "Waning Crescent"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

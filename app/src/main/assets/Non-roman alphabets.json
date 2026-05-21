@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Languages with non-Roman alphabets",
+    "type": "open",
+    "difficulty": "Medium",
+    "answers": [
+      "Russian",
+      "Greek",
+      "Arabic",
+      "Hebrew",
+      "Hindi",
+      "Japanese",
+      "Chinese",
+      "Korean",
+      "Thai",
+      "Georgian",
+      "Armenian",
+      "Bengali",
+      "Tamil",
+      "Ukrainian",
+      "Mongolian"
+    ],
+    "tags": [
+      "General Knowledge"
+    ]
+  }
+]

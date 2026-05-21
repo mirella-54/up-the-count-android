@@ -1,0 +1,20 @@
+{
+  "name": "Poker hands",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "High Card",
+    "One Pair",
+    "Two Pair",
+    "Three of a Kind",
+    "Straight",
+    "Flush",
+    "Full House",
+    "Four of a Kind",
+    "Straight Flush",
+    "Royal Flush"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

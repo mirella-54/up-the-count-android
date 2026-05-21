@@ -1,0 +1,27 @@
+{
+  "name": "Countries starting with B",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Bahamas",
+    "Bahrain",
+    "Bangladesh",
+    "Barbados",
+    "Belarus",
+    "Belgium",
+    "Belize",
+    "Benin",
+    "Bhutan",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Brunei",
+    "Bulgaria",
+    "Burkina Faso",
+    "Burundi"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

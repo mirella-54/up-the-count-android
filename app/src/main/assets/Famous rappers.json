@@ -1,0 +1,30 @@
+{
+  "name": "Famous rappers",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "The Notorious B.I.G.",
+    "Tupac Shakur",
+    "Eminem",
+    "Jay-Z",
+    "Nas",
+    "Snoop Dogg",
+    "Kendrick Lamar",
+    "Drake",
+    "Kanye West",
+    "Lil Wayne",
+    "Dr. Dre",
+    "Andre 3000",
+    "Ice Cube",
+    "Rakim",
+    "50 Cent",
+    "J. Cole",
+    "Lauryn Hill",
+    "Busta Rhymes",
+    "Method Man",
+    "LL Cool J"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

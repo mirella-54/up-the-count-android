@@ -1,0 +1,26 @@
+{
+  "name": "Pringles flavours",
+  "type": "open",
+  "difficulty": "easy",
+  "answers": [
+    "Original",
+    "Sour Cream & Onion",
+    "Salt & Vinegar",
+    "Cheese & Onion",
+    "Paprika",
+    "Hot & Spicy",
+    "Texas BBQ",
+    "Smokey Bacon",
+    "Prawn Cocktail",
+    "Pizza",
+    "Cheddar Cheese",
+    "Ranch",
+    "Loaded Baked Potato",
+    "Cheesy Cheese",
+    "Ketchup",
+    "Cheese & Sour Cream"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

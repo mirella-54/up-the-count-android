@@ -1,0 +1,15 @@
+{
+  "name": "Layers of the atmosphere",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere",
+    "Thermosphere",
+    "Exosphere"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

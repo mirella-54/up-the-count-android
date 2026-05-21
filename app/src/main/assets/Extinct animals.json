@@ -1,0 +1,25 @@
+{
+  "name": "Extinct animals",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Dodo",
+    "Woolly Mammoth",
+    "Saber-toothed Tiger",
+    "Passenger Pigeon",
+    "Great Auk",
+    "Tasmanian Tiger",
+    "Quagga",
+    "Moa",
+    "Steller's Sea Cow",
+    "Pinta Island Tortoise",
+    "Baiji White Dolphin",
+    "Pyrenean Ibex",
+    "Carolina Parakeet",
+    "Golden Toad",
+    "Zanzibar Leopard"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Disneyland rides",
+  "type": "sealed",
+  "difficulty": "Hard",
+  "answers": [
+    "Space Mountain",
+    "Big Thunder Mountain Railroad",
+    "Matterhorn Bobsleds",
+    "Indiana Jones Adventure",
+    "Pirates of the Caribbean",
+    "Haunted Mansion",
+    "It's a Small World",
+    "Peter Pan's Flight",
+    "Jungle Cruise",
+    "Star Tours",
+    "Millennium Falcon: Smugglers Run",
+    "Star Wars: Rise of the Resistance",
+    "Splash Mountain",
+    "Mr. Toad's Wild Ride",
+    "Alice in Wonderland",
+    "Snow White’s Enchanted Wish",
+    "The Many Adventures of Winnie the Pooh",
+    "Autopia",
+    "Buzz Lightyear Astro Blasters",
+    "Dumbo the Flying Elephant"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

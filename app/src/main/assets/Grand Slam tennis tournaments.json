@@ -1,0 +1,14 @@
+{
+  "name": "Grand Slam tennis tournaments",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Australian Open",
+    "French Open",
+    "Wimbledon",
+    "US Open"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Major human body systems",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Circulatory system",
+    "Digestive system",
+    "Endocrine system",
+    "Excretory system",
+    "Immune system",
+    "Integumentary system",
+    "Muscular system",
+    "Nervous system",
+    "Reproductive system",
+    "Respiratory system",
+    "Skeletal system"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

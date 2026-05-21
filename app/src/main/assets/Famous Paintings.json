@@ -1,0 +1,21 @@
+{
+  "name": "Famous paintings",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": ["Mona Lisa", "The Starry Night", "The Last Supper",
+      "The Scream", "Girl with a Pearl Earring",
+      "The Birth of Venus", "Guernica", "The Persistence of Memory",
+      "Water Lilies", "Sunflowers", "The Night Watch",
+      "Las Meninas", "The Creation of Adam", "American Gothic",
+      "Whistler's Mother", "A Sunday on La Grande Jatte",
+      "The Kiss", "The Great Wave off Kanagawa",
+      "Café Terrace at Night", "Self-Portrait with Thorn Necklace",
+      "Nighthawks", "Christina's World", "The Fighting Temeraire",
+      "Liberty Leading the People", "The School of Athens",
+      "The Hay Wain", "Rain, Steam and Speed",
+      "Arrangement in Grey and Black", "Dogs Playing Poker",
+      "The Anatomy Lesson of Dr. Nicolaes Tulp"],
+  "tags": [
+      "Arts & Entertainment"
+    ]
+}

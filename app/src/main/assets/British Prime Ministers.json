@@ -1,0 +1,32 @@
+{
+  "name": "British prime ministers since 1922",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "Andrew Bonar Law",
+    "Stanley Baldwin",
+    "Ramsay MacDonald",
+    "Neville Chamberlain",
+    "Winston Churchill",
+    "Clement Attlee",
+    "Anthony Eden",
+    "Harold Macmillan",
+    "Alec Douglas-Home",
+    "Harold Wilson",
+    "Edward Heath",
+    "James Callaghan",
+    "Margaret Thatcher",
+    "John Major",
+    "Tony Blair",
+    "Gordon Brown",
+    "David Cameron",
+    "Theresa May",
+    "Boris Johnson",
+    "Liz Truss",
+    "Rishi Sunak",
+    "Keir Starmer"
+  ],
+  "tags": [
+    "History"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Dan Brown books",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Digital Fortress",
+    "Deception Point",
+    "Angels & Demons",
+    "The Da Vinci Code",
+    "The Lost Symbol",
+    "Inferno",
+    "Origin",
+    "Wild Symphony",
+    "The Secret of Secrets"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

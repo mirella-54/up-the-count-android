@@ -1,0 +1,25 @@
+{
+  "name": "Accessories",
+  "type": "open",
+  "difficulty": "easy",
+  "answers": [
+    "Watch",
+    "Necklace",
+    "Bracelet",
+    "Earrings",
+    "Ring",
+    "Belt",
+    "Scarf",
+    "Hat",
+    "Cap",
+    "Sunglasses",
+    "Handbag",
+    "Backpack",
+    "Wallet",
+    "Brooch",
+    "Hair clip"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

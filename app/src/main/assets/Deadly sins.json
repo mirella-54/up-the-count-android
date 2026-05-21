@@ -1,0 +1,17 @@
+{
+  "name": "The Seven Deadly Sins",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Pride",
+    "Greed",
+    "Lust",
+    "Envy",
+    "Gluttony",
+    "Wrath",
+    "Sloth"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

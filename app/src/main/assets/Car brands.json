@@ -1,0 +1,9 @@
+{
+  "name": "Car brands",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": ["Toyota","Volkswagen","Ford","BMW","Mercedes-Benz","Honda","Audi","Hyundai","Nissan","Chevrolet","Kia","Ferrari","Lamborghini","Porsche","Jaguar","Land Rover","Volvo","Rolls-Royce","Bentley","Aston Martin","Maserati","Alfa Romeo","Fiat","Peugeot","Renault","Citroën","Tesla","Mazda","Subaru","Mitsubishi","Lexus","Acura","Infiniti","Genesis","Cadillac","Buick","Dodge","Chrysler","Jeep","GMC","Lincoln","Rivian","Lucid","BYD","Skoda","SEAT","Opel","Saab","Lancia","Dacia"],
+  "tags": [
+      "General Knowledge"
+    ]
+}

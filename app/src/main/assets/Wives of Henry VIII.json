@@ -1,0 +1,16 @@
+{
+  "name": "Wives of Henry VIII",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Catherine of Aragon",
+    "Anne Boleyn",
+    "Jane Seymour",
+    "Anne of Cleves",
+    "Catherine Howard",
+    "Catherine Parr"
+  ],
+  "tags": [
+    "History"
+  ]
+}

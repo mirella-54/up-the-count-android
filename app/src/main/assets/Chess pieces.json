@@ -1,0 +1,16 @@
+{
+  "name": "Standard chess pieces",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "King",
+    "Queen",
+    "Rook",
+    "Bishop",
+    "Knight",
+    "Pawn"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

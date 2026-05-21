@@ -1,0 +1,29 @@
+{
+  "name": "Host nations of the FIFA World Cup",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Uruguay",
+    "Italy",
+    "France",
+    "Brazil",
+    "Switzerland",
+    "Sweden",
+    "Chile",
+    "England",
+    "Mexico",
+    "Argentina",
+    "Spain",
+    "United States",
+    "South Korea",
+    "Japan",
+    "Germany",
+    "South Africa",
+    "Russia",
+    "Qatar",
+    "Canada"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

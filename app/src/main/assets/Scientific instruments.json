@@ -1,0 +1,25 @@
+{
+  "name": "Scientific instruments",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Microscope",
+    "Telescope",
+    "Barometer",
+    "Thermometer",
+    "Spectrometer",
+    "Seismograph",
+    "Anemometer",
+    "Centrifuge",
+    "Geiger counter",
+    "Calorimeter",
+    "Oscilloscope",
+    "Hydrometer",
+    "Voltmeter",
+    "Ammeter",
+    "Chromatograph"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

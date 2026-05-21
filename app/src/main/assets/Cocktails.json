@@ -1,0 +1,30 @@
+{
+  "name": "Cocktails",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Old Fashioned",
+    "Martini",
+    "Margarita",
+    "Negroni",
+    "Manhattan",
+    "Daiquiri",
+    "Espresso Martini",
+    "Whiskey Sour",
+    "Mojito",
+    "Aperol Spritz",
+    "Moscow Mule",
+    "Gimlet",
+    "Paloma",
+    "French 75",
+    "Cosmopolitan",
+    "Mai Tai",
+    "Bloody Mary",
+    "Sidecar",
+    "White Russian",
+    "Tom Collins"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

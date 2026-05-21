@@ -1,0 +1,40 @@
+{
+"name": "Broadway Musicals",
+"type": "open",
+"difficulty": "Medium",
+"answers": [
+  "Hamilton",
+  "The Lion King",
+  "Wicked",
+  "Chicago",
+  "The Phantom of the Opera",
+  "Les Misérables",
+  "The Book of Mormon",
+  "Aladdin",
+  "Hadestown",
+  "Moulin Rouge!",
+  "Six",
+  "Dear Evan Hansen",
+  "Waitress",
+  "Hairspray",
+  "Mamma Mia!",
+  "Rent",
+  "Cats",
+  "Jersey Boys",
+  "West Side Story",
+  "The Sound of Music",
+  "Kinky Boots",
+  "Cabaret",
+  "My Fair Lady",
+  "The Outsiders",
+  "Titanique",
+  "Schmigadoon!",
+  "The Lost Boys",
+  "Death Becomes Her",
+  "Beaches",
+  "Maybe Happy Ending"
+],
+"tags": [
+"Arts & Entertainment"
+]
+}

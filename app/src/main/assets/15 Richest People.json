@@ -1,0 +1,9 @@
+{
+  "name": "Members of the 15 richest people in the world",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": ["Elon Musk", "Larry Page", "Sergey Brin", "Jeff Bezos", "Mark Zuckerberg", "Larry Ellison", "Bernard Arnault", "Jensen Huang", "Warren Buffett", "Amancio Ortega", "Rob Walton", "Jim Walton", "Michael Dell", "Alice Walton", "Steve Ballmer"],
+  "tags": [
+      "General Knowledge"
+    ]
+}

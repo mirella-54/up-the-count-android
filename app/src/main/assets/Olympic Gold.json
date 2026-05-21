@@ -1,0 +1,35 @@
+{
+  "name": "Olympic Gold Medalists",
+  "type": "open",
+  "difficulty": "Expert",
+  "answers": [
+    "Michael Phelps",
+    "Usain Bolt",
+    "Simone Biles",
+    "Jesse Owens",
+    "Larisa Latynina",
+    "Carl Lewis",
+    "Katie Ledecky",
+    "Paavo Nurmi",
+    "Mark Spitz",
+    "Nadia Comăneci",
+    "Allyson Felix",
+    "Jackie Joyner-Kersee",
+    "Michael Johnson",
+    "Serena Williams",
+    "Roger Federer",
+    "Shaun White",
+    "Lindsey Vonn",
+    "Yuzuru Hanyu",
+    "Muhammad Ali",
+    "Caitlyn Jenner",
+    "Greg Louganis",
+    "Ian Thorpe",
+    "Flo-Jo",
+    "Abebe Bikila",
+    "Jim Thorpe"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

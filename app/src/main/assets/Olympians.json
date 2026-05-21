@@ -1,0 +1,22 @@
+{
+  "name": "The Greek Gods that live on Mount Olympos",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Zeus",
+    "Hera",
+    "Poseidon",
+    "Demeter",
+    "Athena",
+    "Apollo",
+    "Artemis",
+    "Ares",
+    "Hephaestus",
+    "Aphrodite",
+    "Hermes",
+    "Dionysus"
+  ],
+  "tags": [
+    "History"
+  ]
+}

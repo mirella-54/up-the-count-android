@@ -1,0 +1,16 @@
+{
+  "name": "Rivers flowing through 9 or more countries",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "Danube",
+    "Nile",
+    "Congo",
+    "Niger",
+    "Rhine",
+    "Amazon"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

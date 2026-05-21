@@ -1,0 +1,22 @@
+{
+  "name": "Famous football stadiums",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Wembley Stadium",
+    "Camp Nou",
+    "Santiago Bernabéu",
+    "Old Trafford",
+    "Anfield",
+    "San Siro",
+    "Allianz Arena",
+    "Maracanã",
+    "Estadio Azteca",
+    "Signal Iduna Park",
+    "Stade de France",
+    "Estádio da Luz"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

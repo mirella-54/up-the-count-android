@@ -1,0 +1,24 @@
+{
+  "name": "Countries in Oceania",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Australia",
+    "Federated States of Micronesia",
+    "Fiji",
+    "Kiribati",
+    "Marshall Islands",
+    "Nauru",
+    "New Zealand",
+    "Palau",
+    "Papua New Guinea",
+    "Samoa",
+    "Solomon Islands",
+    "Tonga",
+    "Tuvalu",
+    "Vanuatu"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

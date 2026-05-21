@@ -1,0 +1,20 @@
+{
+  "name": "Marvel characters",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": ["Iron Man", "Captain America", "Spider-Man", "Thor",
+      "Black Widow", "Hulk", "Hawkeye", "Black Panther",
+      "Doctor Strange", "Captain Marvel", "Ant-Man", "Wasp",
+      "Scarlet Witch", "Vision", "Falcon", "Winter Soldier",
+      "Daredevil", "Luke Cage", "Jessica Jones", "Iron Fist",
+      "Deadpool", "Wolverine", "Storm", "Cyclops", "Jean Grey",
+      "Magneto", "Professor X", "Gambit", "Rogue", "Beast",
+      "Thanos", "Loki", "Nick Fury", "War Machine",
+      "Rocket Raccoon", "Groot", "Star-Lord", "Gamora", "Drax",
+      "Nebula", "Mantis", "Silver Surfer", "Galactus", "Venom",
+      "Green Goblin", "Doctor Doom", "Red Skull", "Ultron",
+      "Mysterio", "Kingpin"],
+  "tags": [
+      "Arts & Entertainment"
+    ]
+}

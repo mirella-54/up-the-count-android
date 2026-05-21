@@ -1,0 +1,20 @@
+{
+  "name": "Scientific laws and principles",
+  "type": "open",
+  "difficulty": "Hard",
+  "answers": [
+    "Newton's Laws of Motion",
+    "Law of Universal Gravitation",
+    "Hubble's Law",
+    "Kepler's Laws of Planetary Motion",
+    "Archimedes' Principle",
+    "Heisenberg Uncertainty Principle",
+    "Bernoulli's Principle",
+    "Ohm's Law",
+    "Boyle's Law",
+    "First Law of Thermodynamics"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

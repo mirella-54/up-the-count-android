@@ -1,0 +1,35 @@
+{
+  "name": "McDonald's burgers",
+  "type": "open",
+  "difficulty": "easy",
+  "answers": [
+    "Hamburger",
+    "Cheeseburger",
+    "Double Cheeseburger",
+    "Triple Cheeseburger",
+    "McDouble",
+    "Big Mac",
+    "Double Big Mac",
+    "Quarter Pounder Deluxe",
+    "Big Tasty",
+    "Double Big Tasty",
+    "Big Arch",
+    "McCrispy",
+    "Spicy McCrispy",
+    "Cheese & Bacon McCrispy",
+    "McChicken",
+    "Double McChicken",
+    "McChicken Sandwich",
+    "Chicken Big Mac",
+    "Filet-O-Fish",
+    "Double Filet-O-Fish",
+    "McPlant",
+    "McVeggie",
+    "Hamburger Royal (Cheese/TS variants)",
+    "McRib",
+    "McRoyale"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Planets in our solar system",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": ["Mercury","Venus","Earth","Mars","Jupiter","Saturn","Uranus","Neptune"],
+  "tags": [
+      "Science"
+    ]
+}

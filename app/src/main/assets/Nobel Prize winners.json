@@ -1,0 +1,30 @@
+{
+  "name": "Nobel Prize winners",
+  "type": "open",
+  "difficulty": "Expert",
+  "answers": [
+    "Albert Einstein",
+    "Marie Curie",
+    "Niels Bohr",
+    "Ernest Hemingway",
+    "Gabriel Garcia Marquez",
+    "Malala Yousafzai",
+    "Barack Obama",
+    "Mother Teresa",
+    "Martin Luther King Jr.",
+    "Nelson Mandela",
+    "Alexander Fleming",
+    "Peter Higgs",
+    "Paul Krugman",
+    "Amartya Sen",
+    "Kazuo Ishiguro",
+    "Bob Dylan",
+    "Roger Penrose",
+    "Abdus Salam",
+    "John Bardeen",
+    "Dorothy Hodgkin"
+  ],
+  "tags": [
+    "History"
+  ]
+}

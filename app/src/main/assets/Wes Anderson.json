@@ -1,0 +1,21 @@
+{
+  "name": "Wes Anderson movies",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Bottle Rocket",
+    "Rushmore",
+    "The Royal Tenenbaums",
+    "The Life Aquatic with Steve Zissou",
+    "The Darjeeling Limited",
+    "Fantastic Mr. Fox",
+    "Moonrise Kingdom",
+    "The Grand Budapest Hotel",
+    "Isle of Dogs",
+    "The French Dispatch",
+    "Asteroid City"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

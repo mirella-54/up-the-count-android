@@ -1,0 +1,30 @@
+{
+  "name": "Medical TV shows",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Grey's Anatomy",
+    "House",
+    "ER",
+    "Scrubs",
+    "The Good Doctor",
+    "Chicago Med",
+    "New Amsterdam",
+    "Private Practice",
+    "Nip/Tuck",
+    "The Resident",
+    "Code Black",
+    "Casualty",
+    "Holby City",
+    "St. Elsewhere",
+    "M*A*S*H",
+    "Royal Pains",
+    "Doc Martin",
+    "Nurse Jackie",
+    "Body of Proof",
+    "Saving Hope"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

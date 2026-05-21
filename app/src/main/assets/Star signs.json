@@ -1,0 +1,22 @@
+{
+  "name": "Star signs",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

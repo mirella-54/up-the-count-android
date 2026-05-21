@@ -1,0 +1,24 @@
+{
+  "name": "Countries bordering Russia",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "Norway",
+    "Finland",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Poland",
+    "Belarus",
+    "Ukraine",
+    "Georgia",
+    "Azerbaijan",
+    "Kazakhstan",
+    "Mongolia",
+    "China",
+    "North Korea"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

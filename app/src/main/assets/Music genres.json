@@ -1,0 +1,17 @@
+{
+  "name": "Music genres",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": ["Pop", "Rock", "Hip-Hop", "Jazz", "Classical", "Blues",
+      "Country", "R&B", "Electronic", "Reggae", "Soul",
+      "Metal", "Folk", "Punk", "Disco", "Funk", "Gospel",
+      "Latin", "Dance", "Indie", "Alternative", "House",
+      "Techno", "Trance", "Drum and Bass", "Dubstep",
+      "K-Pop", "Afrobeats", "Bossa Nova", "Ambient",
+      "Grunge", "Emo", "Ska", "Swing", "Opera",
+      "Bluegrass", "Trap", "Lo-fi", "Psychedelic", "New Wave", "Opera"],
+  "tags": [
+      "Arts & Entertainment"
+    ]
+}
+

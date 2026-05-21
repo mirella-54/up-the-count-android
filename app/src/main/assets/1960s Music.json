@@ -1,0 +1,35 @@
+{
+  "name": "Musical artists famous in the 1960s",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Bob Dylan",
+    "Elvis Presley",
+    "The Beach Boys",
+    "The Who",
+    "The Doors",
+    "The Kinks",
+    "Jimi Hendrix",
+    "Janis Joplin",
+    "Aretha Franklin",
+    "James Brown",
+    "The Supremes",
+    "Simon & Garfunkel",
+    "The Byrds",
+    "Creedence Clearwater Revival",
+    "The Temptations",
+    "The Four Tops",
+    "The Animals",
+    "The Velvet Underground",
+    "The Monkees",
+    "The Jackson 5",
+    "Marvin Gaye",
+    "Otis Redding",
+    "Ray Charles"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Flowers",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Rose",
+    "Tulip",
+    "Daisy",
+    "Sunflower",
+    "Lily",
+    "Orchid",
+    "Daffodil",
+    "Lavender",
+    "Poppy",
+    "Carnation",
+    "Peony",
+    "Chrysanthemum",
+    "Bluebell",
+    "Marigold",
+    "Jasmine"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

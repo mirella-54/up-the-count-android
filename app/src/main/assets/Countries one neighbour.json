@@ -1,0 +1,27 @@
+{
+  "name": "Countries with one neighboring country",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Canada",
+    "Portugal",
+    "Ireland",
+    "South Korea",
+    "United Kingdom",
+    "Denmark",
+    "The Gambia",
+    "Vatican City",
+    "San Marino",
+    "Lesotho",
+    "Monaco",
+    "Brunei",
+    "Haiti",
+    "Dominican Republic",
+    "Papua New Guinea",
+    "Timor-Leste",
+    "Qatar"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

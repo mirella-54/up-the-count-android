@@ -1,0 +1,22 @@
+{
+  "name": "Dog breeds",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": ["Labrador Retriever", "German Shepherd", "Golden Retriever",
+                      "French Bulldog", "Bulldog", "Poodle", "Beagle", "Rottweiler",
+                      "Yorkshire Terrier", "Dachshund", "Boxer", "Siberian Husky",
+                      "Great Dane", "Doberman Pinscher", "Miniature Schnauzer",
+                      "Shih Tzu", "Border Collie", "Australian Shepherd",
+                      "Bernese Mountain Dog", "Maltese", "Pug", "Cocker Spaniel",
+                      "Chihuahua", "Pembroke Welsh Corgi", "Dalmatian",
+                      "Greyhound", "Irish Setter", "Saint Bernard", "Weimaraner",
+                      "Bullmastiff", "Newfoundland", "Chow Chow", "Shar Pei",
+                      "Akita", "Samoyed", "Alaskan Malamute", "Bichon Frise",
+                      "Cavalier King Charles Spaniel", "Jack Russell Terrier",
+                      "Staffordshire Bull Terrier", "Whippet", "Basset Hound",
+                      "Bloodhound", "Cane Corso", "Belgian Malinois", "Vizsla",
+                      "Havanese", "Papillon", "Shiba Inu", "Basenji"],
+  "tags": [
+      "General Knowledge"
+    ]
+}

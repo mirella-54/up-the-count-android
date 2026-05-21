@@ -1,0 +1,34 @@
+{
+  "name": "Current F1 Grand Prix locations",
+  "type": "sealed",
+  "difficulty": "Hard",
+  "answers": [
+    "Sakhir",
+    "Jeddah",
+    "Melbourne",
+    "Suzuka",
+    "Shanghai",
+    "Miami",
+    "Imola",
+    "Monaco",
+    "Montreal",
+    "Barcelona",
+    "Spielberg",
+    "Silverstone",
+    "Budapest",
+    "Spa-Francorchamps",
+    "Zandvoort",
+    "Monza",
+    "Baku",
+    "Singapore",
+    "Austin",
+    "Mexico City",
+    "Interlagos",
+    "Las Vegas",
+    "Lusail",
+    "Abu Dhabi"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

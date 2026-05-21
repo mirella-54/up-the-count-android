@@ -1,0 +1,40 @@
+{
+  "name": "Hot drinks",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Coffee",
+    "Tea",
+    "Hot Chocolate",
+    "Latte",
+    "Cappuccino",
+    "Espresso",
+    "Americano",
+    "Macchiato",
+    "Mocha",
+    "Flat White",
+    "Chai Latte",
+    "Matcha Latte",
+    "Hot Toddy",
+    "Mulled Wine",
+    "Peppermint Tea",
+    "Chamomile Tea",
+    "Green Tea",
+    "Rooibos Tea",
+    "Jasmine Tea",
+    "Earl Grey",
+    "English Breakfast Tea",
+    "Oolong Tea",
+    "White Tea",
+    "Horlicks",
+    "Milo",
+    "Ovaltine",
+    "Turmeric Latte",
+    "Bone Broth",
+    "Hot Apple Cider",
+    "Warm Milk"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

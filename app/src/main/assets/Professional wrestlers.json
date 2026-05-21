@@ -1,0 +1,30 @@
+{
+  "name": "Professional wrestlers",
+  "type": "open",
+  "difficulty": "Hard",
+  "answers": [
+    "Hulk Hogan",
+    "Stone Cold Steve Austin",
+    "The Rock",
+    "John Cena",
+    "The Undertaker",
+    "Ric Flair",
+    "Shawn Michaels",
+    "Bret Hart",
+    "Randy Savage",
+    "Andre the Giant",
+    "Triple H",
+    "Brock Lesnar",
+    "Roman Reigns",
+    "Seth Rollins",
+    "CM Punk",
+    "Kurt Angle",
+    "Mick Foley",
+    "Kane",
+    "Rey Mysterio",
+    "Edge"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

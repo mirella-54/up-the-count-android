@@ -1,0 +1,20 @@
+{
+  "name": "Major types of clouds",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Cirrus",
+    "Cirrocumulus",
+    "Cirrostratus",
+    "Altocumulus",
+    "Altostratus",
+    "Stratus",
+    "Stratocumulus",
+    "Nimbostratus",
+    "Cumulus",
+    "Cumulonimbus"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

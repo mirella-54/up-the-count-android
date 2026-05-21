@@ -1,0 +1,39 @@
+{
+  "name": "Instruments in a classical orchestra",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Violin",
+    "Viola",
+    "Cello",
+    "Double Bass",
+    "Harp",
+    "Flute",
+    "Piccolo",
+    "Oboe",
+    "Cor Anglais",
+    "Clarinet",
+    "Bass Clarinet",
+    "Bassoon",
+    "Contrabassoon",
+    "French Horn",
+    "Trumpet",
+    "Trombone",
+    "Tuba",
+    "Timpani",
+    "Glockenspiel",
+    "Xylophone",
+    "Marimba",
+    "Vibraphone",
+    "Snare Drum",
+    "Bass Drum",
+    "Cymbals",
+    "Triangle",
+    "Tambourine",
+    "Piano",
+    "Celesta"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

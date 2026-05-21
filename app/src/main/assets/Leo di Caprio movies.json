@@ -1,0 +1,42 @@
+{
+  "name": "Movies starring Leonardo DiCaprio",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Blood Diamond",
+    "Body of Lies",
+    "Catch Me If You Can",
+    "Celebrity",
+    "Critters 3",
+    "Django Unchained",
+    "Don't Look Up",
+    "Don's Plum",
+    "Gangs of New York",
+    "Inception",
+    "J. Edgar",
+    "Killers of the Flower Moon",
+    "Marvin's Room",
+    "Once Upon a Time in Hollywood",
+    "One Battle After Another",
+    "Poison Ivy",
+    "Revolutionary Road",
+    "Romeo + Juliet",
+    "Shutter Island",
+    "The Aviator",
+    "The Basketball Diaries",
+    "The Beach",
+    "The Departed",
+    "The Great Gatsby",
+    "The Man in the Iron Mask",
+    "The Quick and the Dead",
+    "The Revenant",
+    "The Wolf of Wall Street",
+    "This Boy's Life",
+    "Titanic",
+    "Total Eclipse",
+    "What's Eating Gilbert Grape"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

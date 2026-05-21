@@ -1,0 +1,22 @@
+{
+  "name": "Human organs",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Brain",
+    "Heart",
+    "Lungs",
+    "Liver",
+    "Kidneys",
+    "Pancreas",
+    "Spleen",
+    "Stomach",
+    "Small Intestine",
+    "Large Intestine",
+    "Bladder",
+    "Skin"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

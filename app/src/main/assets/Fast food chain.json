@@ -1,0 +1,28 @@
+{
+  "name": "Fast food chains",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "McDonald's",
+    "Burger King",
+    "KFC",
+    "Subway",
+    "Domino's",
+    "Pizza Hut",
+    "Taco Bell",
+    "Wendy's",
+    "Chick-fil-A",
+    "Five Guys",
+    "Papa John's",
+    "Chipotle",
+    "Shake Shack",
+    "Little Caesars",
+    "Arby's",
+    "Hardee's",
+    "Carl's Jr.",
+    "Pret A Manger"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

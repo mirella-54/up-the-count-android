@@ -1,0 +1,22 @@
+{
+  "name": "Countries in South America",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "Guyana",
+    "Paraguay",
+    "Peru",
+    "Suriname",
+    "Uruguay",
+    "Venezuela"
+  ],
+  "tags": [
+    "Geography"
+  ]
+}

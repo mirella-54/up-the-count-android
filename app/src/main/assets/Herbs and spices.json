@@ -1,0 +1,30 @@
+{
+  "name": "Herbs and spices",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Basil",
+    "Oregano",
+    "Thyme",
+    "Rosemary",
+    "Sage",
+    "Parsley",
+    "Coriander",
+    "Cinnamon",
+    "Turmeric",
+    "Cumin",
+    "Paprika",
+    "Ginger",
+    "Nutmeg",
+    "Cloves",
+    "Cardamom",
+    "Dill",
+    "Chives",
+    "Mint",
+    "Saffron",
+    "Star Anise"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

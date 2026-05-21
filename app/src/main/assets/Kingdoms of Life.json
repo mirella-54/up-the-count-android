@@ -1,0 +1,15 @@
+{
+  "name": "The Five Kingdoms of Life",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Monera",
+    "Protista",
+    "Fungi",
+    "Plantae",
+    "Animalia"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

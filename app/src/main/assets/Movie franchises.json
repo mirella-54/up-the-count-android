@@ -1,0 +1,30 @@
+{
+  "name": "Movie franchises",
+  "type": "open",
+  "difficulty": "Easy",
+  "answers": [
+    "Marvel Cinematic Universe",
+    "Star Wars",
+    "Harry Potter",
+    "James Bond",
+    "The Lord of the Rings",
+    "Fast & Furious",
+    "Jurassic Park",
+    "DC Extended Universe",
+    "Mission: Impossible",
+    "Transformers",
+    "Pirates of the Caribbean",
+    "The Hunger Games",
+    "Star Trek",
+    "Despicable Me",
+    "Rocky",
+    "Terminator",
+    "Alien",
+    "Die Hard",
+    "Indiana Jones",
+    "The Matrix"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

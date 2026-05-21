@@ -1,0 +1,30 @@
+{
+  "name": "Engineering disciplines",
+  "type": "open",
+  "difficulty": "Medium",
+  "answers": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Chemical Engineering",
+    "Aerospace Engineering",
+    "Computer Engineering",
+    "Software Engineering",
+    "Industrial Engineering",
+    "Materials Engineering",
+    "Biomedical Engineering",
+    "Environmental Engineering",
+    "Structural Engineering",
+    "Nuclear Engineering",
+    "Petroleum Engineering",
+    "Systems Engineering",
+    "Mechatronics Engineering",
+    "Robotics Engineering",
+    "Geotechnical Engineering",
+    "Transportation Engineering",
+    "Marine Engineering"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

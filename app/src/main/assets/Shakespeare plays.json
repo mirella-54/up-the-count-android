@@ -1,0 +1,11 @@
+{
+  "name": "Shakespeare plays",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "All's Well That Ends Well", "As You Like It", "The Comedy of Errors", "Love's Labour's Lost", "Measure for Measure", "The Merchant of Venice", "The Merry Wives of Windsor", "A Midsummer Night's Dream", "Much Ado About Nothing", "The Taming of the Shrew", "The Tempest", "Twelfth Night", "The Two Gentlemen of Verona", "The Winter's Tale", "King John", "Richard II", "Henry IV", "Henry V", "Henry VI", "Richard III", "Henry VIII", "Romeo and Juliet", "Coriolanus", "Titus Andronicus", "Timon of Athens", "Julius Caesar", "Macbeth", "Hamlet", "Troilus and Cressida", "King Lear", "Othello", "Antony and Cleopatra", "Cymbeline", "Pericles, Prince of Tyre", "The Two Noble Kinsmen"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

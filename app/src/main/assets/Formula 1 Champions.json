@@ -1,0 +1,11 @@
+{
+  "name": "Formula 1 World Drivers' Champions",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "Giuseppe Farina", "Lando Norris", "Juan Manuel Fangio", "Alberto Ascari", "Mike Hawthorn", "Jack Brabham", "Phil Hill", "Graham Hill", "Jim Clark", "John Surtees", "Denny Hulme", "Jackie Stewart", "Jochen Rindt", "Emerson Fittipaldi", "James Hunt", "Niki Lauda", "Mario Andretti", "Jody Scheckter", "Alan Jones", "Nelson Piquet", "Keke Rosberg", "Alain Prost", "Ayrton Senna", "Nigel Mansell", "Michael Schumacher", "Damon Hill", "Jacques Villeneuve", "Mika Häkkinen", "Fernando Alonso", "Kimi Räikkönen", "Lewis Hamilton", "Jenson Button", "Sebastian Vettel", "Nico Rosberg", "Max Verstappen"
+  ],
+  "tags": [
+    "Sports"
+  ]
+}

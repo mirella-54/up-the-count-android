@@ -1,0 +1,27 @@
+{
+  "name": "Art periods",
+  "type": "open",
+  "difficulty": "Difficult",
+  "answers": [
+    "Ancient Egyptian art",
+    "Mesopotamian art",
+    "Byzantine art",
+    "Renaissance",
+    "Baroque",
+    "Rococo",
+    "Neoclassicism",
+    "Romanticism",
+    "Realism",
+    "Impressionism",
+    "Post-Impressionism",
+    "Art Nouveau",
+    "Expressionism",
+    "Cubism",
+    "Dada",
+    "Surrealism",
+    "Pop Art"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}
