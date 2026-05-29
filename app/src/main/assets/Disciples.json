@@ -1,0 +1,22 @@
+{
+  "name": "12 disciples of Jesus",
+  "type": "sealed",
+  "difficulty": "Difficult",
+  "answers": [
+    "Peter",
+    "Andrew",
+    "James, son of Zebedee",
+    "John",
+    "Philip",
+    "Bartholomew",
+    "Thomas",
+    "Matthew",
+    "James, son of Alphaeus",
+    "Thaddaeus",
+    "Simon the Zealot",
+    "Judas Iscariot"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

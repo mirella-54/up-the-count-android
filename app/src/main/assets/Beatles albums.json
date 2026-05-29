@@ -1,0 +1,24 @@
+{
+  "name": "The Beatles albums",
+  "type": "sealed",
+  "difficulty": "Medium",
+  "answers": [
+    "Please Please Me",
+    "With the Beatles",
+    "A Hard Day's Night",
+    "Beatles for Sale",
+    "Help!",
+    "Rubber Soul",
+    "Revolver",
+    "Sgt. Pepper's Lonely Hearts Club Band",
+    "Magical Mystery Tour",
+    "The Beatles (\"The White Album\")",
+    "Yellow Submarine",
+    "Abbey Road",
+    "Let It Be",
+    "Past Masters"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Santa's reindeer",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Dasher",
+    "Dancer",
+    "Prancer",
+    "Vixen",
+    "Comet",
+    "Cupid",
+    "Donner",
+    "Blitzen",
+    "Rudolph"
+  ],
+  "tags": [
+    "General Knowledge"
+  ]
+}

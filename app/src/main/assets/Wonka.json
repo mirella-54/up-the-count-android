@@ -1,0 +1,15 @@
+{
+  "name": "Willy Wonka Golden Ticket Winners",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Charlie Bucket",
+    "Augustus Gloop",
+    "Veruca Salt",
+    "Violet Beauregarde",
+    "Mike Teavee"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

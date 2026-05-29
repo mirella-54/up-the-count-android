@@ -1,0 +1,17 @@
+{
+  "name": "Seven dwarfs",
+  "type": "sealed",
+  "difficulty": "Easy",
+  "answers": [
+    "Doc",
+    "Grumpy",
+    "Happy",
+    "Sleepy",
+    "Bashful",
+    "Sneezy",
+    "Dopey"
+  ],
+  "tags": [
+    "Arts & Entertainment"
+  ]
+}

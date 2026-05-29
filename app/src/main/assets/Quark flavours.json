@@ -1,0 +1,16 @@
+{
+  "name": "Quark Flavours",
+  "type": "sealed",
+  "difficulty": "Expert",
+  "answers": [
+    "Up",
+    "Down",
+    "Charm",
+    "Strange",
+    "Top",
+    "Bottom"
+  ],
+  "tags": [
+    "Science"
+  ]
+}

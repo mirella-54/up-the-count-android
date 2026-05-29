@@ -1,6 +1,6 @@
 {
   "name": "Herbs and spices",
-  "type": "sealed",
+  "type": "open",
   "difficulty": "Medium",
   "answers": [
     "Basil",

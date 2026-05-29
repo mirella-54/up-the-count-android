@@ -1,5 +1,5 @@
 {
-  "name": "Wes Anderson movies",
+  "name": "Wes Anderson Feature Films",
   "type": "sealed",
   "difficulty": "Medium",
   "answers": [
@@ -13,7 +13,9 @@
     "The Grand Budapest Hotel",
     "Isle of Dogs",
     "The French Dispatch",
-    "Asteroid City"
+    "Asteroid City",
+    "The Wonderful Story of Henry Sugar and Three More",
+    "The Phoenician Scheme"
   ],
   "tags": [
     "Arts & Entertainment"
