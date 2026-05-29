@@ -22,7 +22,7 @@ class GameViewModel : ViewModel() {
 
     enum class GameScreen {
         START, SETUP, TAG_SELECTION, CATEGORY, BIDDING,
-        JUDGE_SELECTION, COUNTING, SCORE, WINNER, HOW_TO
+        BID_REVEAL, JUDGE_SELECTION, COUNTING, SCORE, WINNER, HOW_TO
     }
 
     private val _players = MutableStateFlow<List<Player>>(emptyList())
@@ -66,7 +66,6 @@ class GameViewModel : ViewModel() {
         _maxRounds.value = (_maxRounds.value - 1).coerceAtLeast(1)
     }
 
-    // 👑 NEW: Tracks the previous judge for fair rotation
     private var lastJudgeIndex: Int = -1
 
     fun navigateTo(screen: GameScreen) {
@@ -113,7 +112,6 @@ class GameViewModel : ViewModel() {
         usedCategoryIDs.clear()
         _selectedTags.value = CategoryStore.shared.allTags.toSet()
 
-        // 👑 NEW: Random starting point for judge rotation
         lastJudgeIndex = if (_players.value.isNotEmpty()) {
             Random.nextInt(_players.value.size)
         } else {
@@ -216,7 +214,9 @@ class GameViewModel : ViewModel() {
             currentTurnIndex = 0,
             activePlayers = (0 until count).toSet(),
             currentHighestBid = 0,
-            currentHighestBidderIndex = null
+            currentHighestBidderIndex = null,
+            // All players start with no bid recorded (null = hasn't bid yet)
+            playerBids = (0 until count).associateWith { null }
         )
 
         _currentView.value = GameScreen.BIDDING
@@ -224,56 +224,39 @@ class GameViewModel : ViewModel() {
 
     fun placeBid(amount: Int) {
         val state = _biddingState.value ?: return
-        val updatedState = state.copy(
-            currentHighestBid = amount,
-            currentHighestBidderIndex = state.currentPlayerIndex
-        )
-        _biddingState.value = updatedState
+        val currentPlayer = state.currentPlayerIndex
 
-        val ceiling = _currentRound.value?.category?.totalCount
-        if (ceiling != null && amount >= ceiling) {
-            finalizeBidding()
-        } else {
-            advanceBidding()
-        }
+        val updatedBids = state.playerBids.toMutableMap()
+        updatedBids[currentPlayer] = amount
+
+        // Recompute highest bid across all submitted bids so far
+        val allSubmittedBids = updatedBids.entries.filter { it.value != null }
+        val highestBid = allSubmittedBids.maxOfOrNull { it.value!! } ?: amount
+        val topBidders = allSubmittedBids.filter { it.value == highestBid }.map { it.key }
+        // null means tie (resolved later on reveal screen), single entry means clear leader
+        val highestBidder = if (topBidders.size == 1) topBidders.first() else null
+
+        _biddingState.value = state.copy(
+            playerBids = updatedBids,
+            currentHighestBid = highestBid,
+            currentHighestBidderIndex = highestBidder
+        )
+
+        advanceBidding()
     }
 
     fun fold() {
         val state = _biddingState.value ?: return
+        val currentPlayer = state.currentPlayerIndex
 
-        val updatedActivePlayers = state.activePlayers.toMutableSet().apply {
-            remove(state.currentPlayerIndex)
-        }
+        // Record fold as null bid and remove from active players
+        val updatedBids = state.playerBids.toMutableMap()
+        updatedBids[currentPlayer] = null
 
-        // 👇 Everyone folded
-        if (updatedActivePlayers.isEmpty()) {
-            _lastRoundResult.value = RoundResult(
-                bid = 0,
-                actual = 0,
-                category = _currentRound.value!!.category,
-                success = false,
-                isSweep = false,
-                basePoints = 0,
-                pointsAwarded = 0
-            )
-
-            _players.value = _players.value.map {
-                it.copy(lastPointsEarned = 0)
-            }
-
-            _biddingState.value = null
-
-            _currentView.value =
-                if (_currentRoundNumber.value == maxRounds.value) {
-                    GameScreen.WINNER
-                } else {
-                    GameScreen.SCORE
-                }
-
-            return
-        }
+        val updatedActivePlayers = state.activePlayers - currentPlayer
 
         _biddingState.value = state.copy(
+            playerBids = updatedBids,
             activePlayers = updatedActivePlayers
         )
 
@@ -283,22 +266,82 @@ class GameViewModel : ViewModel() {
     private fun advanceBidding() {
         val state = _biddingState.value ?: return
 
-        // 👇 Only auto-finalise if somebody has actually bid
-        if (
-            state.activePlayers.size <= 1 &&
-            state.currentHighestBidderIndex != null
-        ) {
-            finalizeBidding()
+        // All active players have placed a bid when every player in activePlayers
+        // has a non-null entry in playerBids
+        val allActiveBid = state.activePlayers.all { playerIndex ->
+            state.playerBids[playerIndex] != null
+        }
+
+        // Everyone has either bid or folded — go to reveal
+        val allFolded = state.activePlayers.isEmpty()
+
+        if (allFolded || allActiveBid) {
+            _biddingState.value = state.copy(allBidsIn = true)
+            _currentView.value = GameScreen.BID_REVEAL
             return
         }
 
+        // Advance to the next active player who hasn't bid yet
         var next = (state.currentTurnIndex + 1) % state.playerOrder.size
-
-        while (!state.activePlayers.contains(state.playerOrder[next])) {
+        var safetyCounter = 0
+        while (
+            !state.activePlayers.contains(state.playerOrder[next]) ||
+            state.playerBids[state.playerOrder[next]] != null
+        ) {
             next = (next + 1) % state.playerOrder.size
+            safetyCounter++
+            if (safetyCounter > state.playerOrder.size) break
         }
 
         _biddingState.value = state.copy(currentTurnIndex = next)
+    }
+
+    /**
+     * Called from BidRevealView when the user taps Continue or Next Round.
+     * Handles: everyone folded, clear winner, or tie (winner already resolved
+     * on the UI side and passed in as resolvedWinner).
+     */
+    fun confirmBidReveal(resolvedWinner: Int? = null) {
+        val state = _biddingState.value
+        val bids = state?.playerBids ?: emptyMap()
+
+        val actualBids = bids.entries.filter { it.value != null }
+
+        // Everyone folded — skip round, award no points
+        if (actualBids.isEmpty()) {
+            _lastRoundResult.value = RoundResult(
+                bid = 0,
+                actual = 0,
+                category = _currentRound.value!!.category,
+                success = false,
+                isSweep = false,
+                basePoints = 0,
+                pointsAwarded = 0
+            )
+            _players.value = _players.value.map { it.copy(lastPointsEarned = 0) }
+            _biddingState.value = null
+            _currentView.value =
+                if (_currentRoundNumber.value == maxRounds.value) GameScreen.WINNER
+                else GameScreen.SCORE
+            return
+        }
+
+        val highestBid = actualBids.maxOf { it.value!! }
+        val topBidders = actualBids.filter { it.value == highestBid }.map { it.key }
+
+        // Use the tie-resolved winner from UI, or the sole top bidder
+        val winner = resolvedWinner ?: topBidders.first()
+
+        _currentRound.value = _currentRound.value?.copy(
+            activePlayerIndex = winner,
+            targetNumber = highestBid
+        )
+
+        selectJudge(excluding = winner)
+        _biddingState.value = null
+        biddingLeadIndex = (biddingLeadIndex + 1) % maxOf(_players.value.size, 1)
+
+        _currentView.value = GameScreen.JUDGE_SELECTION
     }
 
     private fun finalizeBidding() {
@@ -322,29 +365,23 @@ class GameViewModel : ViewModel() {
         _currentView.value = GameScreen.JUDGE_SELECTION
     }
 
-    // 👑 UPDATED: Fair rotating judge selection
     private fun selectJudge(excluding: Int) {
         val playerCount = _players.value.size
 
         if (playerCount <= 1) {
-            _currentRound.value = _currentRound.value?.copy(
-                judgeIndex = excluding
-            )
+            _currentRound.value = _currentRound.value?.copy(judgeIndex = excluding)
             return
         }
 
         var nextJudge = (lastJudgeIndex + 1) % playerCount
 
-        // Skip the active player
         if (nextJudge == excluding) {
             nextJudge = (nextJudge + 1) % playerCount
         }
 
         lastJudgeIndex = nextJudge
 
-        _currentRound.value = _currentRound.value?.copy(
-            judgeIndex = nextJudge
-        )
+        _currentRound.value = _currentRound.value?.copy(judgeIndex = nextJudge)
     }
 
     fun startCounting() {
@@ -353,9 +390,7 @@ class GameViewModel : ViewModel() {
 
     fun incrementCount() {
         val round = _currentRound.value ?: return
-        _currentRound.value = round.copy(
-            currentCount = round.currentCount + 1
-        )
+        _currentRound.value = round.copy(currentCount = round.currentCount + 1)
     }
 
     fun finishRound() {
@@ -376,11 +411,8 @@ class GameViewModel : ViewModel() {
         }
 
         _currentView.value =
-            if (_currentRoundNumber.value == maxRounds.value) {
-                GameScreen.WINNER
-            } else {
-                GameScreen.SCORE
-            }
+            if (_currentRoundNumber.value == maxRounds.value) GameScreen.WINNER
+            else GameScreen.SCORE
     }
 
     fun goToNextRound() {
@@ -400,8 +432,6 @@ class GameViewModel : ViewModel() {
         biddingLeadIndex = 0
         usedCategoryIDs.clear()
         _selectedTags.value = emptySet()
-
-        // 👑 Reset judge rotation
         lastJudgeIndex = -1
 
         _players.value = _players.value.map {
@@ -429,14 +459,6 @@ class GameViewModel : ViewModel() {
                 -base
             }
 
-        return RoundResult(
-            bid,
-            actual,
-            round.category,
-            success,
-            isSweep,
-            base,
-            awarded
-        )
+        return RoundResult(bid, actual, round.category, success, isSweep, base, awarded)
     }
 }

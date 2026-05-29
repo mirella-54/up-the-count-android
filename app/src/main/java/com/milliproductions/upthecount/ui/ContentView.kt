@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.milliproductions.upthecount.ui.bidding.BidRevealView
 import com.milliproductions.upthecount.viewmodels.GameViewModel
 import com.milliproductions.upthecount.ui.start.StartView
 import com.milliproductions.upthecount.ui.setup.PlayerSetupView
@@ -34,6 +35,7 @@ fun ContentView(
         GameViewModel.GameScreen.WINNER -> WinnerView(vm = vm, modifier = modifier)
         GameViewModel.GameScreen.HOW_TO -> HowToPlayView(vm = vm, modifier = modifier)
         GameViewModel.GameScreen.BIDDING -> BiddingView(vm = vm, modifier = modifier)
+        GameViewModel.GameScreen.BID_REVEAL -> BidRevealView(vm = vm, modifier = modifier)
         GameViewModel.GameScreen.JUDGE_SELECTION -> JudgeSelectionView(vm = vm, modifier = modifier)
         GameViewModel.GameScreen.TAG_SELECTION -> TagSelectionView(vm = vm, modifier = modifier)
     }

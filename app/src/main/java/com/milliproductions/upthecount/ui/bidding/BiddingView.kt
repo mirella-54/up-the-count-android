@@ -62,11 +62,10 @@ fun BiddingView(
     val bidCeiling = currentRound?.category?.totalCount
     val atMaxBid = bidCeiling != null && currentBidAmount >= bidCeiling
 
-    // Side effect to reset bid amount when turn changes
+    // Reset bid to 1 and show handoff whenever the active player changes
     LaunchedEffect(currentPlayerIndex) {
         if (biddingState != null) {
-            val minBid = biddingState?.minimumBid ?: 1
-            currentBidAmount = if (bidCeiling != null) min(minBid, bidCeiling) else minBid
+            currentBidAmount = if (bidCeiling != null) min(1, bidCeiling) else 1
             showingHandoff = true
         }
     }
@@ -104,8 +103,7 @@ fun BiddingView(
                     currentBidAmount = currentBidAmount,
                     atMaxBid = atMaxBid,
                     onMinusClick = {
-                        val minBid = biddingState?.minimumBid ?: 1
-                        if (currentBidAmount > minBid) currentBidAmount -= 1
+                        if (currentBidAmount > 1) currentBidAmount -= 1
                     },
                     onPlusClick = {
                         if (bidCeiling != null) {
@@ -115,7 +113,6 @@ fun BiddingView(
                         }
                     },
                     onPlaceBid = {
-                        // 🎯 POPUP REMOVED: Now finishes bidding immediately even if at max bid
                         showingHandoff = true
                         vm.placeBid(currentBidAmount)
                     },
@@ -149,10 +146,14 @@ fun HandoffScreen(
     ) {
         Spacer(modifier = Modifier.weight(1f))
 
+        // Player avatar with ripple rings
         Box(contentAlignment = Alignment.Center, modifier = Modifier.padding(bottom = 28.dp)) {
             Box(modifier = Modifier.size(200.dp).clip(CircleShape).background(playerColor.copy(alpha = 0.12f)))
             Box(modifier = Modifier.size(148.dp).clip(CircleShape).background(playerColor.copy(alpha = 0.22f)))
-            Box(contentAlignment = Alignment.Center, modifier = Modifier.size(100.dp).clip(CircleShape).background(playerColor.copy(alpha = 0.9f))) {
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier.size(100.dp).clip(CircleShape).background(playerColor.copy(alpha = 0.9f))
+            ) {
                 currentPlayer?.let {
                     Icon(
                         imageVector = PlayerIcon.getIconForName(it.iconName),
@@ -164,17 +165,52 @@ fun HandoffScreen(
             }
         }
 
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text("Pass the phone to", fontSize = 20.sp, color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.6f))
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Text(
+                "Pass the phone to",
+                fontSize = 20.sp,
+                color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.6f)
+            )
             Text(currentPlayer?.name ?: "Player", fontSize = 44.sp, fontWeight = FontWeight.Bold)
         }
 
-        Spacer(modifier = Modifier.height(24.dp))
+        Spacer(modifier = Modifier.height(12.dp))
+
+        // Secret bid reminder
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            modifier = Modifier
+                .clip(RoundedCornerShape(50))
+                .background(Color.Black.copy(alpha = 0.07f))
+                .padding(horizontal = 14.dp, vertical = 8.dp)
+        ) {
+            Icon(
+                imageVector = Icons.Default.VisibilityOff,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.45f),
+                modifier = Modifier.size(14.dp)
+            )
+            Text(
+                text = "Your bid is secret — don't show anyone!",
+                fontSize = 12.sp,
+                color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.45f)
+            )
+        }
+
+        Spacer(modifier = Modifier.height(16.dp))
 
         if (categoryName.isNotEmpty()) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.clip(RoundedCornerShape(50)).background(Color.White.copy(alpha = 0.88f)).border(1.dp, Color.LightGray.copy(alpha = 0.3f), RoundedCornerShape(50)).padding(horizontal = 18.dp, vertical = 11.dp)
+                modifier = Modifier
+                    .clip(RoundedCornerShape(50))
+                    .background(Color.White.copy(alpha = 0.88f))
+                    .border(1.dp, Color.LightGray.copy(alpha = 0.3f), RoundedCornerShape(50))
+                    .padding(horizontal = 18.dp, vertical = 11.dp)
             ) {
                 Icon(Icons.Default.LocalOffer, null, tint = playerColor, modifier = Modifier.size(16.dp))
                 Spacer(modifier = Modifier.width(8.dp))
@@ -184,7 +220,12 @@ fun HandoffScreen(
 
         Spacer(modifier = Modifier.weight(1f))
 
-        PlayerRosterRow(players, biddingState, getColor, modifier = Modifier.padding(bottom = 24.dp))
+        PlayerRosterRow(
+            players = players,
+            biddingState = biddingState,
+            getColor = getColor,
+            modifier = Modifier.padding(bottom = 24.dp)
+        )
 
         Button(
             onClick = onReady,
@@ -192,7 +233,10 @@ fun HandoffScreen(
             shape = RoundedCornerShape(22.dp),
             modifier = Modifier.fillMaxWidth().height(64.dp)
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
                 Text("I'm Ready!", fontSize = 20.sp, fontWeight = FontWeight.Bold)
                 Icon(Icons.Default.ArrowCircleRight, null, modifier = Modifier.size(24.dp))
             }
@@ -233,6 +277,7 @@ fun BiddingScreen(
                 .padding(horizontal = 20.dp, vertical = 20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
+            // Category info card
             currentRound?.category?.let {
                 Row(
                     modifier = Modifier
@@ -250,12 +295,7 @@ fun BiddingScreen(
                         modifier = Modifier.weight(1f),
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
-                        Text(
-                            it.name,
-                            fontSize = 16.sp,
-                            fontWeight = FontWeight.Bold
-                        )
-
+                        Text(it.name, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                         if (it.totalCount != null) {
                             Text(
                                 text = "Max bid: ${it.totalCount}",
@@ -267,11 +307,18 @@ fun BiddingScreen(
                 }
             }
 
-            CurrentHighestBidCard(biddingState, players, getColor)
             PlayerRosterCard(players, biddingState, getColor)
-            BidStepperCard(biddingState, playerColor, currentBidAmount, bidCeiling, atMaxBid, onMinusClick, onPlusClick, onPlaceBid)
+            BidStepperCard(
+                playerColor = playerColor,
+                currentBidAmount = currentBidAmount,
+                bidCeiling = bidCeiling,
+                atMaxBid = atMaxBid,
+                onMinusClick = onMinusClick,
+                onPlusClick = onPlusClick,
+                onPlaceBid = onPlaceBid
+            )
 
-            val canFold = biddingState?.openingBidPlaced ?: false
+            // Fold button
             Button(
                 onClick = onFoldClick,
                 colors = ButtonDefaults.buttonColors(
@@ -280,19 +327,9 @@ fun BiddingScreen(
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth().height(56.dp)
             ) {
-                Icon(
-                    Icons.Default.BackHand,
-                    null,
-                    tint = Color.DarkGray
-                )
-
+                Icon(Icons.Default.BackHand, null, tint = Color.DarkGray)
                 Spacer(modifier = Modifier.width(8.dp))
-
-                Text(
-                    text = "Fold",
-                    color = Color.DarkGray,
-                    fontWeight = FontWeight.Bold
-                )
+                Text(text = "Fold", color = Color.DarkGray, fontWeight = FontWeight.Bold)
             }
 
             Spacer(modifier = Modifier.height(40.dp))
@@ -316,8 +353,18 @@ fun PlayerHeaderBar(
     ) {
         currentPlayer?.let { player ->
             Box(contentAlignment = Alignment.Center) {
-                Box(modifier = Modifier.size(44.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.25f)))
-                Icon(imageVector = PlayerIcon.getIconForName(player.iconName), contentDescription = null, tint = Color.White, modifier = Modifier.size(20.dp))
+                Box(
+                    modifier = Modifier
+                        .size(44.dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.25f))
+                )
+                Icon(
+                    imageVector = PlayerIcon.getIconForName(player.iconName),
+                    contentDescription = null,
+                    tint = Color.White,
+                    modifier = Modifier.size(20.dp)
+                )
             }
             Spacer(modifier = Modifier.width(12.dp))
             Column {
@@ -334,83 +381,6 @@ fun PlayerHeaderBar(
                 fontWeight = FontWeight.Bold,
                 color = playerColor
             )
-        }
-    }
-}
-
-@Composable
-fun CurrentHighestBidCard(
-    biddingState: BiddingState?,
-    players: List<Player>,
-    getColor: (Int) -> Color
-) {
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(18.dp))
-            .background(Color.White.copy(alpha = 0.88f))
-            .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp)
-    ) {
-        Text(
-            text = "Current highest bid",
-            fontSize = 12.sp,
-            fontWeight = FontWeight.Bold,
-            color = Color.Gray
-        )
-
-        val openingPlaced = biddingState?.openingBidPlaced == true
-        val bidderIndex = biddingState?.currentHighestBidderIndex
-
-        if (openingPlaced && bidderIndex != null && bidderIndex < players.size) {
-            val bidder = players[bidderIndex]
-            val bidderColor = getColor(bidderIndex)
-
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier.size(44.dp)
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .clip(CircleShape)
-                            .background(bidderColor.copy(alpha = 0.15f))
-                    )
-                    Icon(
-                        imageVector = PlayerIcon.getIconForName(bidder.iconName),
-                        contentDescription = null,
-                        tint = bidderColor,
-                        modifier = Modifier.size(18.dp)
-                    )
-                }
-                Spacer(modifier = Modifier.width(12.dp))
-                Text(text = bidder.name, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                Spacer(modifier = Modifier.weight(1f))
-                Text(
-                    text = "${biddingState.currentHighestBid}",
-                    fontSize = 42.sp,
-                    fontWeight = FontWeight.Bold,
-                    fontFamily = FontFamily.SansSerif,
-                    color = bidderColor
-                )
-            }
-        } else {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Default.QuestionMark,
-                    contentDescription = null,
-                    tint = Color.Gray
-                )
-                Text(
-                    text = "No bid yet — you go first!",
-                    fontSize = 14.sp,
-                    color = Color.Gray
-                )
-            }
         }
     }
 }
@@ -443,6 +413,7 @@ fun PlayerRosterCard(
             players.forEachIndexed { index, player ->
                 val isActive = biddingState?.activePlayers?.contains(index) ?: true
                 val isCurrent = biddingState?.currentPlayerIndex == index
+                val hasBid = biddingState?.playerBids?.get(index) != null
                 val playerColor = getColor(index)
 
                 Column(
@@ -455,7 +426,12 @@ fun PlayerRosterCard(
                             modifier = Modifier
                                 .size(48.dp)
                                 .clip(CircleShape)
-                                .background(if (isActive) playerColor else Color.Gray.copy(alpha = 0.18f))
+                                .background(
+                                    when {
+                                        !isActive -> Color.Gray.copy(alpha = 0.18f)
+                                        else -> playerColor
+                                    }
+                                )
                                 .border(
                                     width = if (isCurrent) 3.dp else 0.dp,
                                     color = if (isCurrent) playerColor else Color.Transparent,
@@ -469,7 +445,18 @@ fun PlayerRosterCard(
                                 modifier = Modifier.size(18.dp)
                             )
                         }
-                        if (!isActive) {
+                        // Checkmark overlay when this player has already submitted a bid
+                        if (hasBid) {
+                            Icon(
+                                imageVector = Icons.Default.CheckCircle,
+                                contentDescription = null,
+                                tint = Color(0xFF4CAF50),
+                                modifier = Modifier
+                                    .size(16.dp)
+                                    .clip(CircleShape)
+                                    .background(Color.White)
+                            )
+                        } else if (!isActive) {
                             Icon(
                                 imageVector = Icons.Default.Cancel,
                                 contentDescription = null,
@@ -494,7 +481,6 @@ fun PlayerRosterCard(
 
 @Composable
 fun BidStepperCard(
-    biddingState: BiddingState?,
     playerColor: Color,
     currentBidAmount: Int,
     bidCeiling: Int?,
@@ -503,8 +489,6 @@ fun BidStepperCard(
     onPlusClick: () -> Unit,
     onPlaceBid: () -> Unit
 ) {
-    val minBidLimit = biddingState?.minimumBid ?: 1
-
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -514,12 +498,7 @@ fun BidStepperCard(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        Text(
-            text = "Your bid",
-            fontSize = 12.sp,
-            fontWeight = FontWeight.Bold,
-            color = Color.Gray
-        )
+        Text(text = "Your bid", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = Color.Gray)
 
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -527,19 +506,17 @@ fun BidStepperCard(
         ) {
             IconButton(
                 onClick = onMinusClick,
-                enabled = currentBidAmount > minBidLimit,
+                enabled = currentBidAmount > 1,
                 modifier = Modifier
                     .size(48.dp)
-                    .repeatWhilePressed(
-                        onRepeat = {
-                            if (currentBidAmount > minBidLimit) onMinusClick()
-                        }
-                    )
+                    .repeatWhilePressed(onRepeat = {
+                        if (currentBidAmount > 1) onMinusClick()
+                    })
             ) {
                 Icon(
                     imageVector = Icons.Default.RemoveCircle,
                     contentDescription = null,
-                    tint = if (currentBidAmount > minBidLimit) playerColor else Color.Gray.copy(alpha = 0.25f),
+                    tint = if (currentBidAmount > 1) playerColor else Color.Gray.copy(alpha = 0.25f),
                     modifier = Modifier.fillMaxSize()
                 )
             }
@@ -558,11 +535,9 @@ fun BidStepperCard(
                 enabled = !atMaxBid,
                 modifier = Modifier
                     .size(48.dp)
-                    .repeatWhilePressed(
-                        onRepeat = {
-                            if (!atMaxBid) onPlusClick()
-                        }
-                    )
+                    .repeatWhilePressed(onRepeat = {
+                        if (!atMaxBid) onPlusClick()
+                    })
             ) {
                 Icon(
                     imageVector = Icons.Default.AddCircle,
@@ -577,13 +552,6 @@ fun BidStepperCard(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
-            if (biddingState?.openingBidPlaced == true) {
-                Text(
-                    text = "Must be at least $minBidLimit",
-                    fontSize = 12.sp,
-                    color = Color.Gray
-                )
-            }
             if (atMaxBid && bidCeiling != null) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -623,17 +591,15 @@ fun BidStepperCard(
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Text(
-                    text = "Place Bid",
+                    text = "Lock In Bid",
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White
                 )
                 if (atMaxBid) {
-                    Icon(
-                        imageVector = Icons.Default.Star,
-                        contentDescription = null,
-                        tint = Color.White
-                    )
+                    Icon(imageVector = Icons.Default.Star, contentDescription = null, tint = Color.White)
+                } else {
+                    Icon(imageVector = Icons.Default.Lock, contentDescription = null, tint = Color.White)
                 }
             }
         }
