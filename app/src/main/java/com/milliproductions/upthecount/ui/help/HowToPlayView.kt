@@ -98,28 +98,35 @@ fun HowToPlayView(
                         icon = Icons.Default.AutoAwesome,
                         color = TagColor.pastelPink,
                         title = "Get a Category",
-                        text = "A random category is revealed each round — from Countries in Africa to Types of Pasta."
+                        text = "A random category is revealed each round, from Countries in Africa to Types of Pasta."
                     )
 
                     InstructionCard(
                         icon = Icons.Default.CheckCircle,
-                        color = TagColor.pastelBlue,
+                        color = TagColor.pastelGreen,
                         title = "Verified vs. Social",
                         text = "Verified categories have a fixed answer list and the app checks your answers. Social categories are judged by the group."
                     )
 
                     InstructionCard(
-                        icon = Icons.Default.Forum,
+                        icon = Icons.Default.VisibilityOff,
                         color = TagColor.pastelOrange,
-                        title = "The Bidding Auction",
-                        text = "Players take turns bidding how many answers they can name. Each player must either bid higher than the current leader, or fold."
+                        title = "Secret Bidding",
+                        text = "Each player secretly bids how many answers they think they can name. Pass the phone around and make sure that no one sees anyone else's bid! You can also fold if you'd rather sit this round out."
+                    )
+
+                    InstructionCard(
+                        icon = Icons.Default.Casino,
+                        color = TagColor.pastelPink,
+                        title = "Bids Revealed",
+                        text = "Once everyone has bid, the highest bid is revealed. If two or more players tied for the highest bid, the app randomly picks one of them to go."
                     )
 
                     InstructionCard(
                         icon = Icons.Default.Gavel,
                         color = TagColor.pastelYellow,
                         title = "The Judge",
-                        text = "Once bidding ends, a judge is randomly chosen to monitor the round and confirm the answers."
+                        text = "Once the winner is decided, a judge is randomly chosen from the remaining players to monitor the round and confirm the answers."
                     )
 
                     InstructionCard(
@@ -131,7 +138,7 @@ fun HowToPlayView(
 
                     InstructionCard(
                         icon = Icons.Default.Star,
-                        color = TagColor.pastelYellow,
+                        color = TagColor.pastelBlue,
                         title = "Sweep Bonus",
                         text = "On a Verified category, if the naming player manages to name every single answer, they earn double points for that round!"
                     )
@@ -142,7 +149,7 @@ fun HowToPlayView(
                         icon = Icons.Default.EmojiEvents,
                         color = TagColor.pastelOrange,
                         title = "Win the Game",
-                        text = "After 10 rounds, the player with the highest score wins. Scores can go negative, so don't overbid!"
+                        text = "After 10 rounds, the player with the highest score wins. Scores can go negative, so think carefully before you bid big!"
                     )
 
                     PrimaryButton(
@@ -196,7 +203,7 @@ private fun ScoringCard() {
                     .background(TagColor.pastelBlue)
             ) {
                 Icon(
-                    imageVector = Icons.Default.Exposure, // Clean fallback for iOS "plusminus"
+                    imageVector = Icons.Default.Exposure,
                     contentDescription = null,
                     tint = Color.White,
                     modifier = Modifier.size(20.dp)

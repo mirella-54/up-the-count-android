@@ -5,7 +5,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Star
@@ -27,6 +26,7 @@ import com.milliproductions.upthecount.ui.components.CategoryTypeBadge
 import com.milliproductions.upthecount.ui.components.DifficultyBadge
 import com.milliproductions.upthecount.ui.components.PlayfulBackground
 import com.milliproductions.upthecount.ui.components.PrimaryButton
+import com.milliproductions.upthecount.ui.components.QuitGameButton
 import com.milliproductions.upthecount.ui.components.Squiggle
 import com.milliproductions.upthecount.viewmodels.GameViewModel
 import kotlinx.coroutines.delay
@@ -43,10 +43,6 @@ fun CategoryView(
     var displayedCategory by remember { mutableStateOf("") }
     var ghostCategories by remember { mutableStateOf(listOf<String>()) }
 
-    // The whole spin animation runs inside this LaunchedEffect.
-    // Keyed on category.id, so every reroll restarts the animation.
-    // When the key changes, Compose cancels the running coroutine
-    // and starts a fresh one — no orphaned timers.
     LaunchedEffect(category?.id) {
         android.util.Log.d("Reroll", "SPIN: ${category?.name} (id=${category?.id})")
         val targetName = category?.name ?: return@LaunchedEffect
@@ -85,20 +81,12 @@ fun CategoryView(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.SpaceBetween
         ) {
-            // 🔙 Back
+            // 🔙 Quit — confirms before resetting all game state
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.Start
             ) {
-                IconButton(
-                    onClick = { vm.navigateTo(GameViewModel.GameScreen.SETUP) },
-                    modifier = Modifier
-                        .size(48.dp)
-                        .clip(CircleShape)
-                        .background(Color.White.copy(alpha = 0.9f))
-                ) {
-                    Icon(Icons.Default.ArrowBack, contentDescription = "Back", tint = Color.DarkGray)
-                }
+                QuitGameButton(vm = vm)
             }
 
             // ✨ Header
@@ -248,7 +236,6 @@ fun CategoryView(
                     }
                 }
             } else {
-                // Reserve the same vertical space so the layout doesn't jump
                 Spacer(modifier = Modifier.height(60.dp))
             }
 
